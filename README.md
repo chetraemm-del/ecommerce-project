@@ -1,16 +1,48 @@
-# React + Vite
+# E-Commerce Website
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A frontend-only e-commerce website built with React.js to showcase products with a clean and user-friendly interface.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- Best-Selling Products
+- All Products
+- Product Grid Layout
+- About Page
+- Contact Page
+- Responsive User Interface
+- Page Navigation with React Router
 
-## React Compiler
+## Technologies Used
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- React.js
+- JavaScript
+- HTML
+- CSS
+- React Router
 
-## Expanding the ESLint configuration
+## Project Overview
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+This project was my first React.js application. It helped me understand React fundamentals, including reusable components, React Hooks, routing, and frontend application structure.
+
+> **Note:** This is a frontend-only project. It does not support shopping cart functionality, order placement, or payment processing.
+
+## Getting Started
+
+1. Clone the repository:
+
+   ```bash
+   git clone https://github.com/chetraemm-del/ecommerce-project
+
+2. Navigate to the project folder:
+   
+   ```bash
+   cd react-ecommerce-v2
+
+3. Run the development server:
+
+   ```bash
+   npm run dev
+
+## Author
+   Name: Your Name
+   GitHub: https://github.com/chetraemm-de
