@@ -44,5 +44,6 @@ This project was my first React.js application. It helped me understand React fu
    npm run dev
 
 ## Author
-   Name: Your Name
+   Name: Chhum Chetra
+   
    GitHub: https://github.com/chetraemm-de
